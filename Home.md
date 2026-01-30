@@ -23,6 +23,15 @@
 [[如何参与百科贡献？]]
 
 
+## 访问与编辑
+
+本项目内容分散存储于 Wiki 模块与静态网页中，请根据需求选择入口：
+
+* **在线阅读**：[https://montagesubs.github.io/wiki/](https://montagesubs.github.io/wiki/)
+  * *推荐阅读途径，具备优化的排版样式。*
+* **协作编辑**：[https://github.com/MontageSubs/wiki/wiki](https://github.com/MontageSubs/wiki/wiki)
+  * *百科的唯一编辑入口，欢迎任何贡献者直接参与编写。*
+
 ---
 
 <div align="center" markdown="1">
